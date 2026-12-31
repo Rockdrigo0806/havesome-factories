@@ -98,3 +98,9 @@ npm test         # builds, then checks the API and every scene in a browser
 ```
 
 A new scene or a new look is welcome: [how to add one](docs/develop.md).
+
+## Contributors
+
+<a href="https://github.com/Zacaria/havesome-factories/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Zacaria/havesome-factories" alt="Contributors to havesome-factories">
+</a>
